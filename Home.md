@@ -20,14 +20,19 @@ X = left channel
 Y = right channel
  
 ### **Encoding**
-xside[n] = 1/2 ∙ (xLeft[n] − xRight[n])  = xside[n] = 0.5f * (xLeft[n] - xRight[n])
-xmid[n] = 1/2 ∙ (xLeft[n] + xRight[n])  = xmid[n] = 0.5f * (xLeft[n] + xRight[n])
+
+xside[n] = 1/2 ∙ (xLeft[n] − xRight[n])  == xside[n] = 0.5f * (xLeft[n] - xRight[n])
+
+
+xmid[n] = 1/2 ∙ (xLeft[n] + xRight[n])  == xmid[n] = 0.5f * (xLeft[n] + xRight[n])
 
 and 
 
 ### **Decoding**
 yLeft[n] = (xmid[n] + xside[n]) 
-yRight[n] = (xmid[n] − xside[n])   where: xleft is the input signal for the left channel 
+yRight[n] = (xmid[n] − xside[n]) 
+
+  where: xleft is the input signal for the left channel 
 xright is the input signal for the right channel
  
 xside is the encoded side signal 
