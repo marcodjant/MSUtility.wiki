@@ -9,7 +9,10 @@ Most commonly it can be used for controlling the image width of a track. Addit
 Other popular uses of M/S processing allow to make the bass mono, reducing the muddiness of a track, isolate vocals from a track, and generally applying a range of different processing to the individual channels.
 
 ## **HOW IT WORKS**
- Mid and Sides channels are obtained by summing and subtracting the original Left and Right channels of the stereo signal respectively, allowing you to isolate and enhance certain characteristics within the original stereo signal. As the Mid channel represent the sum of both signals, only shared information will be enhanced, conversely in the Sides channel only unique information is retained. While in practice, the separation is not absolutely perfect it is still a very powerful tool to use.  PROCESSING M/S processing is a two steps process: encoding and decoding. When using MS processing, a conventional stereo signal with a left channel and right channel is separated into a mid channel and a sides channel. 
+ Mid and Sides channels are obtained by summing and subtracting the original Left and Right channels of the stereo signal respectively, allowing you to isolate and enhance certain characteristics within the original stereo signal. As the Mid channel represent the sum of both signals, only shared information will be enhanced, conversely in the Sides channel only unique information is retained. While in practice, the separation is not absolutely perfect it is still a very powerful tool to use.  
+
+## **PROCESSING **
+M/S processing is a two steps process: encoding and decoding. When using MS processing, a conventional stereo signal with a left channel and right channel is separated into a mid channel and a sides channel. 
 This way it is possible to equalize or compress the sounds in the center of a mix independently of the sounds on the sides.
 
 Therefore, it takes one stereo signals =
