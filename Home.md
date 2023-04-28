@@ -4,7 +4,7 @@
 Mid-side (M/S) processing is a special technique for manipulating stereo signals. Originally accredited to EMI engineer Alan Blumlein in the 1930s and then expanded by Danish engineer Holger Lauridsen in the 50’s, M/S is essentially begins as a special microphone technique. The purpose of M/S processing is to decompose a stereo signal into different parts as mean for gaining more detailed control over the signal. 
 Among its basic functionalities It allows to apply different processing to the MID (central pan image) and to SIDE (L/R part of the image) individually, most commonly EQ and Compression.
 
-## ** ## HOW TO USE IT**
+## ** HOW TO USE IT**
 Most commonly it can be used for controlling the image width of a track. Additional parameters give you this control over different bands (i.e. Low and High), like in the case of this software. This allows for softer tweaking which is desirable since Mid/Side processing can easily get out of hand, for example making the low end sound too muddy.
 Other popular uses of M/S processing allow to make the bass mono, reducing the muddiness of a track, isolate vocals from a track, and generally applying a range of different processing to the individual channels.
 
@@ -16,7 +16,7 @@ Therefore, it takes one stereo signals =
 X = left channel
 Y = right channel
  
-### **Encoding **
+### **Encoding**
 xside[n] = 1/2 ∙ (xLeft[n] − xRight[n])  = xside[n] = 0.5f * (xLeft[n] - xRight[n])
 xmid[n] = 1/2 ∙ (xLeft[n] + xRight[n])  = xmid[n] = 0.5f * (xLeft[n] + xRight[n])
 
@@ -31,7 +31,7 @@ xside is the encoded side signal
 xmid is the encoded mid signal 		
 n is the sample number 
 
-### **stereo image widening** is achieved by this formula 
+### **Stereo image widening** is achieved by this formula 
 side = (w) ∙ (left − right) 
 mid = (2−w)∙(left +right)
  Where w is the stereo width parameter that has a value between 0-2 
@@ -47,7 +47,7 @@ This is obviously an undesirable feature which will be fixed in future revisions
 ## **INSTALLATION**
  Free to download! Requires Juce and any compiler of your choice! Any collaboration is welcome!!
  
-## **References ## **
+## **References **
 McAllister, M. (2023). Mid/Side Processing Explained. [online] Produce Like A Pro. Available at: https://producelikeapro.com/blog/mid-side-processing/ [Accessed 28 Apr. 2023].
 Hack Audio. (n.d.). MS Encoding. [online] Available at: https://www.hackaudio.com/digital-signal-processing/stereo-audio/mid-side-processing/ms-encoding/ [Accessed 28 Apr. 2023].
 Hack Audio. (n.d.). MS Decoding. [online] Available at: https://www.hackaudio.com/digital-signal-processing/stereo-audio/mid-side-processing/ms-decoding/ [Accessed 28 Apr. 2023].
