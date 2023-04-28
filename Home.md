@@ -49,6 +49,10 @@ This is obviously an undesirable feature which will be fixed in future revisions
  
 ## **References **
 McAllister, M. (2023). Mid/Side Processing Explained. [online] Produce Like A Pro. Available at: https://producelikeapro.com/blog/mid-side-processing/ [Accessed 28 Apr. 2023].
+
 Hack Audio. (n.d.). MS Encoding. [online] Available at: https://www.hackaudio.com/digital-signal-processing/stereo-audio/mid-side-processing/ms-encoding/ [Accessed 28 Apr. 2023].
+
 Hack Audio. (n.d.). MS Decoding. [online] Available at: https://www.hackaudio.com/digital-signal-processing/stereo-audio/mid-side-processing/ms-decoding/ [Accessed 28 Apr. 2023].
+
 Hack Audio. (n.d.). Stereo Image Widening. [online] Available at: https://www.hackaudio.com/digital-signal-processing/stereo-audio/stereo-image-widening/ [Accessed 28 Apr. 2023].
+
